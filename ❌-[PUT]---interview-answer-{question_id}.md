@@ -11,12 +11,11 @@
 ```
 
 **request body - form data**
-```json
-{
-  "id":1,
-  "voice":"form-data"
-}
 ```
+question_id에 interview_question_id 전송
+formdata : file 형식으로 mp3 파일 전송
+```
+<img width="961" alt="image" src="https://github.com/Q-CARD/QCARD-ai/assets/80109963/895af232-b38c-48e3-8713-291c0566e976">
 
 <br>
 
@@ -27,6 +26,7 @@
 200:
 ```json
 {
+  "question_id":106
   "message":"정상적으로 전송됨."
 }
 ```
